@@ -1,0 +1,35 @@
+:root {
+  /* --- Colores Principales --- */
+  --bg-primary: #0f0f0f; 
+  --bg-secondary: #1a1a1a; 
+  
+  --accent-color: #b97132; 
+  --accent-hover: #91581f; 
+  
+  /* --- Tipografía --- */
+  --text-main: #e0e0e0; 
+  /* Gris claro para párrafos y textos secundarios */
+  --text-muted: #a0a0a0; 
+  
+  /* --- Elementos de Interfaz --- */
+  --border-color: #333333; 
+  --success: #2d5a27;
+
+  --bg-strong: #C25B17;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    color: var(--text-main);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

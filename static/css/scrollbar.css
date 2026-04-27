@@ -1,0 +1,29 @@
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent-color) rgba(17, 17, 17, 0.65);
+}
+
+*::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+    background: rgba(17, 17, 17, 0.65);
+    border-radius: 999px; 
+}
+
+*::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+    border-radius: 999px;
+    
+    border: 2px solid rgba(17, 17, 17, 0.65);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-color);
+}
+
+*::-webkit-scrollbar-corner {
+    background: rgba(17, 17, 17, 0.65);
+}
